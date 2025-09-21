@@ -1,0 +1,73 @@
+# Core Dependencies
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+streamlit==1.28.1
+pydantic==2.5.0
+python-multipart==0.0.6
+
+# AI and Machine Learning
+openai==1.3.7
+torch==2.1.1
+torchvision==0.16.1
+transformers==4.36.0
+sentence-transformers==2.2.2
+scikit-learn==1.3.2
+numpy==1.24.4
+pandas==2.1.4
+
+# Image Processing
+Pillow==10.1.0
+opencv-python==4.8.1.78
+imageio==2.33.1
+matplotlib==3.8.2
+seaborn==0.13.0
+
+# Audio Processing
+librosa==0.10.1
+soundfile==0.12.1
+pydub==0.25.1
+scipy==1.11.4
+
+# Web and API
+requests==2.31.0
+httpx==0.25.2
+aiofiles==23.2.0
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+
+# Data Processing
+beautifulsoup4==4.12.2
+lxml==4.9.3
+python-magic==0.4.27
+python-magic-bin==0.4.14  # Windows compatibility
+
+# Utilities
+python-dotenv==1.0.0
+click==8.1.7
+tqdm==4.66.1
+rich==13.7.0
+loguru==0.7.2
+pyyaml==6.0.1
+
+# Browser Extension Development
+selenium==4.15.2
+webdriver-manager==4.0.1
+
+# Testing and Development
+pytest==7.4.3
+pytest-asyncio==0.21.1
+pytest-mock==3.12.0
+black==23.11.0
+flake8==6.1.0
+mypy==1.7.1
+
+# Specialized Detection Models
+detoxify==0.5.2
+torch-audio==2.1.1
+timm==0.9.12
+facenet-pytorch==2.5.3
+
+# Performance and Monitoring
+psutil==5.9.6
+memory-profiler==0.61.0
+line-profiler==4.1.1
